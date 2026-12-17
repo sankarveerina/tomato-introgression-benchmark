@@ -1,0 +1,11 @@
+name: introgression-bench
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - bwa-mem2=2.3
+  - samtools=1.25
+  - bcftools=1.25
+  - fastqc=0.13.0
+  - multiqc=1.35
