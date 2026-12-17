@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ---- Bioinformatics data: never commit ----
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+*.bcf
+*.fa
+*.fasta
+*.fa.gz
+*.fai
+
+# ---- Secrets: never commit ----
+id_*
